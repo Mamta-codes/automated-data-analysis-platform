@@ -3,7 +3,7 @@
 An interactive Streamlit application that automates the data analysis workflow. Users can upload a CSV dataset and perform data inspection, data-quality analysis, outlier detection, machine learning, model evaluation, Explainable AI using SHAP, and AI-generated business insights using Google Gemini.
 
 **Live Demo:** https://automated-data-analysis-platform-y3rufmv9uyf2vqbr9gggkr.streamlit.app/  
-**GitHub Repository:** https://github.com/Mamta-codes/PROJECT-3
+**GitHub Repository:** https://github.com/Mamta-codes/automated-data-analysis-platform
 
 ---
 
